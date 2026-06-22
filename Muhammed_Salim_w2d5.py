@@ -9,7 +9,7 @@ st.set_page_config(
     page_icon="📊",
     layout='wide'
 )
-df=pd.read_csv(r'C:\Users\saali\Desktop\Project_4.1\Data\cleaned_superstore.csv')
+df=pd.read_csv(r'cleaned_superstore.csv')
 df['order_date']=pd.to_datetime(df['order_date'])
 
 with st.sidebar.form("Filter_forms"):
